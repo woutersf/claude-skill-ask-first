@@ -6,6 +6,8 @@ No more typing "ask me questions one by one until you know what to do" in every 
 
 ## Install
 
+Part of [woutersf-marketplace](https://github.com/woutersf/woutersf-marketplace), a collection of Claude Code plugins.
+
 ```shell
 /plugin marketplace add woutersf/woutersf-marketplace
 ```
