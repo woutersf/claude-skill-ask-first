@@ -1,0 +1,13 @@
+{
+  "name": "ask-first",
+  "description": "Makes Claude interview you one question at a time until it knows exactly what to do, then starts working. Triggers with /ask-first or on phrases like 'ask me questions first'.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Frederik Wouters",
+    "email": "frederik.wouters@dropsolid.com",
+    "url": "https://frederikwouters.be/"
+  },
+  "homepage": "https://github.com/woutersf/claude-skill-ask-first",
+  "repository": "https://github.com/woutersf/claude-skill-ask-first",
+  "license": "MIT"
+}
